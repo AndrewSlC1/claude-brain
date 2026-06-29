@@ -1,0 +1,80 @@
+{
+  "name": "claude-brain-corporate",
+  "owner": {
+    "name": "andrew",
+    "email": "n29144340@gmail.com"
+  },
+  "description": "Corporate role skills (executive, finance, HR, marketing, sales, legal, ops, product, data) \u2014 packaged from w95/awesome-claude-corporate-skills.",
+  "plugins": [
+    {
+      "name": "corp-meta",
+      "source": "./plugins/corp-meta",
+      "description": "Meta skills (1) from the corporate set"
+    },
+    {
+      "name": "corp-executive-leadership",
+      "source": "./plugins/corp-executive-leadership",
+      "description": "Executive Leadership skills (12) from the corporate set"
+    },
+    {
+      "name": "corp-finance-accounting",
+      "source": "./plugins/corp-finance-accounting",
+      "description": "Finance Accounting skills (42) from the corporate set"
+    },
+    {
+      "name": "corp-human-resources",
+      "source": "./plugins/corp-human-resources",
+      "description": "Human Resources skills (9) from the corporate set"
+    },
+    {
+      "name": "corp-marketing",
+      "source": "./plugins/corp-marketing",
+      "description": "Marketing skills (15) from the corporate set"
+    },
+    {
+      "name": "corp-sales",
+      "source": "./plugins/corp-sales",
+      "description": "Sales skills (16) from the corporate set"
+    },
+    {
+      "name": "corp-legal-compliance",
+      "source": "./plugins/corp-legal-compliance",
+      "description": "Legal Compliance skills (7) from the corporate set"
+    },
+    {
+      "name": "corp-operations",
+      "source": "./plugins/corp-operations",
+      "description": "Operations skills (11) from the corporate set"
+    },
+    {
+      "name": "corp-it-engineering",
+      "source": "./plugins/corp-it-engineering",
+      "description": "It Engineering skills (14) from the corporate set"
+    },
+    {
+      "name": "corp-product-management",
+      "source": "./plugins/corp-product-management",
+      "description": "Product Management skills (10) from the corporate set"
+    },
+    {
+      "name": "corp-data-analytics",
+      "source": "./plugins/corp-data-analytics",
+      "description": "Data Analytics skills (9) from the corporate set"
+    },
+    {
+      "name": "corp-customer-success",
+      "source": "./plugins/corp-customer-success",
+      "description": "Customer Success skills (10) from the corporate set"
+    },
+    {
+      "name": "corp-procurement-supply-chain",
+      "source": "./plugins/corp-procurement-supply-chain",
+      "description": "Procurement Supply Chain skills (6) from the corporate set"
+    },
+    {
+      "name": "corp-document-processing",
+      "source": "./plugins/corp-document-processing",
+      "description": "Document Processing skills (4) from the corporate set"
+    }
+  ]
+}
